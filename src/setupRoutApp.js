@@ -4,7 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 
 export function setupRootApp(){
-
+return(
 `
 <section id="center">
   <div class="hero">
@@ -57,4 +57,4 @@ export function setupRootApp(){
 <div class="ticks"></div>
 <section id="spacer"></section>
 `
-}
+)}
